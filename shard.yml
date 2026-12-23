@@ -1,0 +1,10 @@
+name: ara3986
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Credit Scenarios — local scenario simulator for credit & score with side-by-side comparison and charts (ARA 3986, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3986:
+    main: src/main.cr
